@@ -1,0 +1,1 @@
+ALTER TABLE "expenses" ADD COLUMN "image" text[] DEFAULT '{}'::text[] NOT NULL;

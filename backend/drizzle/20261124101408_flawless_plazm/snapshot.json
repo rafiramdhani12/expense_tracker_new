@@ -1,0 +1,47 @@
+{
+  "type": "diff",
+  "version": "9",
+  "dialect": "postgres",
+  "id": "e975709b-dc1b-4707-be29-4011102168dc",
+  "prevIds": [
+    "9c4060f8-7228-4718-983f-d8b238473f8c"
+  ],
+  "footprints": [
+    {
+      "statementType": "add_column",
+      "statementTarget": [
+        "column",
+        "public",
+        "expenses",
+        "image"
+      ],
+      "writes": [
+        "s|col|public.expenses.image",
+        "n|col|public.expenses.image",
+        "e|col|public.expenses.image"
+      ],
+      "reads": [
+        "n|tbl|public.expenses",
+        "n|sch|public"
+      ]
+    }
+  ],
+  "deltas": [
+    {
+      "op": "create",
+      "row": {
+        "schema": "public",
+        "table": "expenses",
+        "name": "image",
+        "type": "text",
+        "typeSchema": null,
+        "notNull": true,
+        "dimensions": 1,
+        "default": "'{}'",
+        "generated": null,
+        "identity": null,
+        "entityType": "columns"
+      }
+    }
+  ]
+}

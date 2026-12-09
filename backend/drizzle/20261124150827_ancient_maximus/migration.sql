@@ -1,0 +1,1 @@
+ALTER TABLE "expenses" ADD COLUMN "date" timestamp DEFAULT now() NOT NULL;

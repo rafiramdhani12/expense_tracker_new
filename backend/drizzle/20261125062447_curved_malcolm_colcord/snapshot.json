@@ -1,0 +1,65 @@
+{
+  "type": "diff",
+  "version": "9",
+  "dialect": "postgres",
+  "id": "49d64969-337e-402f-ae3d-4570c863f5d1",
+  "prevIds": [
+    "79fa3298-cefe-4d06-9def-01c253d49668"
+  ],
+  "footprints": [
+    {
+      "statementType": "rename_column",
+      "statementTarget": [
+        "column",
+        "public",
+        "users",
+        "password"
+      ],
+      "writes": [
+        "s|col|public.users.password",
+        "n|col|public.users.password",
+        "s|col|public.users.pin",
+        "n|col|public.users.pin"
+      ],
+      "reads": [
+        "n|tbl|public.users",
+        "n|sch|public"
+      ]
+    },
+    {
+      "statementType": "alter_column",
+      "statementTarget": [
+        "column",
+        "public",
+        "users",
+        "pin"
+      ],
+      "writes": [
+        "s|colprop|public.users.pin.type",
+        "s|colprop|public.users.pin.default"
+      ],
+      "reads": [
+        "n|tbl|public.users",
+        "n|sch|public",
+        "n|col|public.users.pin"
+      ],
+      "sqlHash": "5779b4ecd71b280c"
+    }
+  ],
+  "deltas": [
+    {
+      "op": "rename",
+      "key": "columns\u0000[\"public\",\"users\",\"password\"]",
+      "set": {
+        "name": "pin"
+      }
+    },
+    {
+      "op": "alter",
+      "key": "columns\u0000[\"public\",\"users\",\"pin\"]",
+      "set": {
+        "type": "varchar(6)"
+      }
+    }
+  ]
+}
